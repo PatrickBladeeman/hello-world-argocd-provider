@@ -2,6 +2,8 @@ apiVersion: workflows.kubeplus/v1alpha1
 kind: ResourceComposition
 metadata:
   name: hello-world-service-composition
+  annotations:
+    demo.kubeplus.dev/provider-sync-test: "2026-04-21-a"
 spec:
   newResource:
     resource:
